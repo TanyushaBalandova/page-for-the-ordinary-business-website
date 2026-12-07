@@ -279,10 +279,6 @@ h1 {
     color: #FFFFFF;
 }
 
-.step-icon {
-    transition: transform 0.2s;
-}
-
 .step.step--open .step-icon {
     transform: rotate(180deg);
     transform-origin: 8px center;
