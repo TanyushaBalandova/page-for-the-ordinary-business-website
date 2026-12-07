@@ -1,0 +1,463 @@
+/* Шрифты */
+@font-face {
+    font-family: "Ony One";
+    src: url("../fonts/ONYOne-Regular.woff") format("woff");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Ony One";
+    src: url("../fonts/ONYOne-Medium.woff") format("woff");
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* Общие стили */
+body {
+    margin: 0;
+    font-family: 'Ony One', sans-serif;
+    font-weight: 400;
+    color: #313332;
+}
+
+a {
+    color: #313332;
+    text-decoration: none;
+    font-weight: 400;
+}
+
+.container {
+    max-width: 1360px;
+    margin: auto;
+}
+
+.btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #ad83ff;
+    font-size: 18px;
+    font-weight: 400;
+    color: white;
+}
+
+
+/* ГЛАВНЫЙ КОНТЕНТ */
+
+/* Хлебные крошки */
+.breadcrumbs {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    margin-top: 30px;
+    margin-bottom: 25px;
+    gap: 24px;
+    font-size: 15px;
+    font-weight: 400;
+}
+
+.breadcrumbs__current {
+    color: #AD83FF;
+    font-weight: 400;
+}
+
+main {
+    flex: 1 0 auto;
+    padding-bottom: 32px;
+}
+
+.main>.container {
+    max-width: 1245px;
+}
+
+h1 {
+    margin: 0 0 16px;
+    font-size: 30px;
+    font-weight: 500;
+    line-height: 1.2;
+    text-align: center;
+}
+
+.intro {
+    max-width: 785px;
+    margin: auto;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.15;
+    text-align: center;
+}
+
+.intro--last {
+    margin-top: 16px;
+    margin-bottom: 0;
+}
+
+/* Общая сетка */
+.path {
+    display: grid;
+    grid-template-columns: 1fr 397px;
+    gap: 120px;
+    align-items: start;
+    margin-top: 48px;
+}
+
+/* Список */
+.steps {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.step {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    height: 48px;
+    padding: 0 16px 0 64px;
+    background-color: #F5F5F5;
+}
+
+.step__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    background: transparent;
+    border: none;
+    font-family: inherit;
+    font-size: 18px;
+    font-weight: 400;
+    color: #313332;
+    text-align: left;
+    padding: 0;
+    cursor: pointer;
+}
+
+.step:hover {
+    background-color: #ececec;
+}
+
+.step-icon {
+    flex-shrink: 0;
+    padding-right: 64px;
+}
+
+.step__body {
+    display: none;
+    padding: 12px 0;
+    background-color: #FFFFFF;
+}
+
+.step__body p {
+    margin: 0;
+    font-size: 18px;
+    line-height: 1.35;
+}
+
+
+.step {
+    flex-direction: column;
+    justify-content: center;
+    align-items: stretch;
+    gap: 0;
+    height: auto;
+    min-height: 48px;
+    padding: 0;
+}
+
+.step__header {
+    min-height: 48px;
+    padding: 0 16px 0 64px;
+    box-sizing: border-box;
+}
+
+.step.step--open,
+.step.step--open:hover {
+    background-color: #AD83FF;
+}
+
+.step.step--open .step__header {
+    color: #FFFFFF;
+}
+
+.step.step--open .step-icon {
+    content: url(images/open.svg);
+}
+
+.step.step--open .step__body {
+    display: block;
+}
+
+
+/* Правая колонка */
+.path-side {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.path-photo {
+    display: block;
+    width: 397px;
+    height: 315px;
+    object-fit: cover;
+}
+
+.btn.btn__main {
+    width: 100%;
+    height: 52px;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+/* ВЕРСИЯ ДЛЯ ПЛАНШЕТА */
+@media (max-width: 1200px) {
+
+    .container {
+        max-width: 1100px;
+    }
+
+    /*   Главный контент   */
+    .main>.container {
+        max-width: 1005px;
+        padding: 0 20px;
+    }
+
+    .steps {
+        width: 540px;
+    }
+
+    .path {
+        grid-template-columns: 1fr 369px;
+        gap: 40px;
+    }
+
+    .path-photo {
+        width: 369px;
+        height: 274px;
+    }
+
+}
+
+/* ВЕРСИЯ ДЛЯ УЗКИХ ПЛАНШЕТОВ */
+@media (max-width: 768px) {
+
+    /*   Главный контент   */
+    .main .container {
+        max-width: 696px;
+        height: auto;
+        margin: auto;
+    }
+
+    h1 {
+        font-size: 30px;
+        margin-top: 24px;
+        margin-bottom: 8px;
+    }
+
+    .intro {
+        font-size: 18px;
+        line-height: 1.2;
+
+    }
+
+    .desktop-br {
+        display: block;
+    }
+
+    .path {
+        display: flex;
+        flex-direction: column;
+        gap: 56px;
+        margin-top: 40px;
+    }
+
+    .path-side {
+        order: -1;
+        width: 100%;
+    }
+
+    .path-photo {
+        width: 100%;
+        max-width: 397px;
+        height: auto;
+        margin: 0 auto;
+    }
+
+    .btn.btn__main {
+        width: 100%;
+        max-width: 397px;
+        margin: 0 auto;
+    }
+
+    .steps {
+        width: 100%;
+        height: auto;
+    }
+
+    .step {
+        padding: 0;
+        height: auto;
+        min-height: 48px;
+    }
+
+    .step__header {
+        font-size: 18px;
+        padding: 12px 64px;
+    }
+}
+
+/* ВЕРСИЯ ДЛЯ ТЕЛЕФОНА */
+@media (max-width: 480px) {
+
+    .container {
+        max-width: 100%;
+        padding: 0 16px;
+        box-sizing: border-box;
+    }
+
+    /*   Хлебные крошки   */
+    .breadcrumbs {
+        margin-top: 7px;
+        margin-bottom: 24px;
+        gap: 12px;
+        font-size: 14px;
+    }
+
+    /*   Главный контент   */
+    .main>.container {
+        max-width: 100%;
+        height: auto;
+        padding: 0 16px;
+    }
+
+    h1 {
+        font-size: 20px;
+        margin: 0 0 16px;
+        text-align: left;
+    }
+
+    .intro {
+        font-size: 16px;
+        line-height: 1.45;
+        text-align: left;
+        max-width: 100%;
+    }
+
+    .intro--last {
+        margin-top: 8px;
+    }
+
+    .intro br,
+    .desktop-br {
+        display: none;
+    }
+
+    .path {
+        display: flex;
+        flex-direction: column;
+        gap: 32px;
+        margin-top: 24px;
+    }
+
+    .path-side {
+        order: -1;
+        width: 100%;
+        gap: 16px;
+    }
+
+    .path-photo {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        margin: 0 auto;
+    }
+
+    .btn.btn__main {
+        width: 100%;
+        max-width: 100%;
+        height: 52px;
+        font-size: 16px;
+        text-align: center;
+        padding: 0 16px;
+        box-sizing: border-box;
+    }
+
+    /*   Аккордеон   */
+    .steps {
+        width: 100%;
+        height: auto;
+        gap: 0;
+    }
+
+    .step {
+        width: 100%;
+        height: auto;
+        min-height: 29px;
+        padding: 2px 0;
+        box-sizing: border-box;
+        background-color: transparent;
+        border-bottom: 1px solid #C4C4C4;
+    }
+
+    .step:last-child {
+        border-bottom: none;
+    }
+
+    .step:hover,
+    .step.step--open,
+    .step.step--open:hover {
+        background-color: transparent;
+    }
+
+    .step__header {
+        min-height: 0;
+        font-size: 16px;
+        font-weight: 500;
+        line-height: 1.2;
+        gap: 12px;
+        align-items: center;
+        padding: 0;
+    }
+
+    .step__header span {
+        flex: 1 1 auto;
+        text-wrap: balance;
+    }
+
+    .step.step--open .step__header {
+        color: #AD83FF;
+    }
+
+
+    .step-icon {
+        display: none;
+    }
+
+    .step__header::after {
+        content: "";
+        flex-shrink: 0;
+        width: 16px;
+        height: 16px;
+        background: url("images/mobile-vector.svg") no-repeat center / 16px 16px;
+    }
+
+    .step.step--open .step__header::after {
+        background-image: url("images/open-mobile.svg");
+    }
+
+    .step__body {
+        padding: 6px 0 22px;
+    }
+
+    .step__body p {
+        font-size: 16px;
+        line-height: 21px;
+    }
+}
